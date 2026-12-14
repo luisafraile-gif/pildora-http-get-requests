@@ -1,6 +1,6 @@
 # 📡 Peticiones HTTP GET con Python (`requests`)
 
-Este repositorio contiene el material teórico y práctico de la píldora sobre **Peticiones HTTP GET en Python**[cite: 5]. Está diseñado para comprender cómo se comunican las aplicaciones a través de la web, realizar consultas a APIs públicas con la librería `requests` y procesar sus respuestas en formato JSON.
+Este repositorio contiene el material teórico y práctico de la píldora sobre **Peticiones HTTP GET en Python**. Está diseñado para comprender cómo se comunican las aplicaciones a través de la web, realizar consultas a APIs públicas con la librería `requests` y procesar sus respuestas en formato JSON.
 
 **Autora:** Luisa Fraile
 
